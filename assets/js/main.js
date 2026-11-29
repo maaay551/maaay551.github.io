@@ -70,28 +70,6 @@
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   revealEls.forEach((el) => revObs.observe(el));
 
-  /* ---------------- count-up numbers ---------------- */
-  const fmt = (v, d) => (d ? v.toFixed(d) : Math.round(v).toLocaleString('en-US'));
-  const countObs = new IntersectionObserver((es) => {
-    es.forEach((e) => {
-      if (!e.isIntersecting) return;
-      countObs.unobserve(e.target);
-      const el = e.target;
-      const end = parseFloat(el.dataset.count);
-      const d = parseInt(el.dataset.decimals || '0', 10);
-      if (reduce()) { el.textContent = fmt(end, d); return; }
-      const dur = 1500;
-      const t0 = performance.now();
-      const step = (now) => {
-        const p = Math.min(1, (now - t0) / dur);
-        el.textContent = fmt(end * (1 - Math.pow(1 - p, 3)), d);
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    });
-  }, { threshold: 0.6 });
-  $$('[data-count]').forEach((el) => countObs.observe(el));
-
   /* ---------------- hero: parallax tiles + tile trail ---------------- */
   const hero = $('.hero');
   const art = $('.hero-art');
