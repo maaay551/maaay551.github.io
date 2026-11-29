@@ -1,29 +1,542 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="My personal website featuring my interests and projects.">
-    <title>My Personal Website</title>
-    <link rel="stylesheet" href="stylesheet.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>May He — AI &amp; Backend Software Engineer</title>
+  <meta name="description" content="May (Wanting) He — AI &amp; backend software engineer building LLM agents, FastAPI services and real-time systems. M.S. ECE at UT Austin · B.S. Computer Science at Texas A&amp;M (4.0).">
+  <meta name="theme-color" content="#F5EFE6">
+  <link rel="canonical" href="https://maaay551.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maaay551.github.io/">
+  <meta property="og:title" content="May He — AI &amp; Backend Software Engineer">
+  <meta property="og:description" content="I build AI agents that think before they speak — and backends that never miss the bus.">
+  <meta property="og:image" content="https://maaay551.github.io/assets/img/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" as="image" href="assets/img/may-mosaic.webp" type="image/webp">
+
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.remove('no-js'); d.classList.add('js');
+      try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') d.setAttribute('data-theme', t); } catch (e) {}
+    })();
+  </script>
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "May He",
+    "alternateName": "Wanting He",
+    "jobTitle": "AI & Backend Software Engineer",
+    "url": "https://maaay551.github.io/",
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Texas A&M University" },
+      { "@type": "CollegeOrUniversity", "name": "The University of Texas at Austin" }
+    ],
+    "knowsLanguage": ["English", "Mandarin Chinese"],
+    "sameAs": [
+      "https://www.linkedin.com/in/wanting-he-220188331",
+      "https://github.com/maaay551"
+    ]
+  }
+  </script>
 </head>
 
 <body>
-    <div id="intro" class="section">
-        <h1>Welcome to My Website</h1>
-        <p>Hello! I'm May.</p>
-        <img src="headshot.jpg" alt="A photo of myself">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner wrap">
+      <a class="brand" href="#top" aria-label="May He, back to top">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-name">May He</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#playground">Playground</a></li>
+          <li><a href="#toolbox">Toolbox</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch color theme">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a7 7 0 0 0 10.7 10.7Z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        </button>
+        <a class="btn btn-ink btn-sm" href="assets/May_He_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero wrap" id="top" aria-label="Introduction">
+      <div class="hero-trail" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <p class="status"><span class="pulse" aria-hidden="true"></span>Open to 2027 internships · SWE · AI · Backend</p>
+        <h1 class="hero-name">
+          <span class="w w1">May</span> <span class="w w2">He</span>
+        </h1>
+        <p class="say">say it <b>“may&nbsp;·&nbsp;huh”</b> <span class="sep">/</span> legal name <b>Wanting&nbsp;He</b></p>
+        <p class="role">AI &amp; Backend Software Engineer</p>
+        <p class="hook">I build AI agents that <em>think before they speak</em> — and backends that never miss the bus.</p>
+        <div class="cta">
+          <a class="btn btn-ink" href="#work">See my work <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#playground">Play with my AI agent</a>
+        </div>
+        <ul class="hero-meta">
+          <li>M.S. ECE · UT Austin ’28</li>
+          <li>B.S. CS · Texas A&amp;M · 4.0</li>
+          <li>Ex-JD.com · Beijing</li>
+        </ul>
+      </div>
+
+      <div class="hero-art">
+        <div class="tiles" aria-hidden="true">
+          <span class="tile t1"></span><span class="tile t2"></span><span class="tile t3"></span>
+          <span class="tile t4"></span><span class="tile t5"></span><span class="tile t6"></span>
+          <span class="tile t7"></span><span class="tile t8"></span><span class="tile t9"></span>
+        </div>
+        <div class="arch">
+          <picture>
+            <source srcset="assets/img/may-mosaic.webp" type="image/webp">
+            <img src="assets/img/may-mosaic.jpg" width="1100" height="1467" fetchpriority="high"
+                 alt="May He in a brown leather jacket and pink tee, standing beside a hand-painted mosaic tile arch">
+          </picture>
+        </div>
+        <div class="badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs><path id="badge-circle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+            <text><textPath href="#badge-circle" textLength="272" lengthAdjust="spacing">open to work ✦ 2027 internships ✦</textPath></text>
+          </svg>
+          <span class="badge-core">✦</span>
+        </div>
+        <p class="sticker" aria-hidden="true">Gig ’em <span>→</span> Hook ’em</p>
+      </div>
+    </section>
+
+    <!-- ============ TAPES ============ -->
+    <div class="tapes" aria-hidden="true">
+      <div class="tape tape-b"><div class="tape-track">
+        <span>Real-time systems</span><span>✦</span><span>Grounded generation</span><span>✦</span><span>Structured traces</span><span>✦</span><span>Evals &amp; tests</span><span>✦</span><span>CI/CD</span><span>✦</span><span>English · 中文</span><span>✦</span>
+        <span>Real-time systems</span><span>✦</span><span>Grounded generation</span><span>✦</span><span>Structured traces</span><span>✦</span><span>Evals &amp; tests</span><span>✦</span><span>CI/CD</span><span>✦</span><span>English · 中文</span><span>✦</span>
+      </div></div>
+      <div class="tape tape-a"><div class="tape-track">
+        <span>Python</span><span>✦</span><span>FastAPI</span><span>✦</span><span>LLM agents</span><span>✦</span><span>PostgreSQL</span><span>✦</span><span>LangGraph</span><span>✦</span><span>Docker</span><span>✦</span><span>TypeScript</span><span>✦</span><span>React</span><span>✦</span><span>Pytest</span><span>✦</span>
+        <span>Python</span><span>✦</span><span>FastAPI</span><span>✦</span><span>LLM agents</span><span>✦</span><span>PostgreSQL</span><span>✦</span><span>LangGraph</span><span>✦</span><span>Docker</span><span>✦</span><span>TypeScript</span><span>✦</span><span>React</span><span>✦</span><span>Pytest</span><span>✦</span>
+      </div></div>
     </div>
 
-    <div class="section">
-        <h2>About Me</h2>
-        <p>I enjoy learning new things.</p>
+    <!-- ============ ABOUT ============ -->
+    <section class="section wrap" id="about">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><span>01</span> About</p>
+        <h2>Hi, I’m May. I love the <em>unglamorous</em> parts of AI.</h2>
+      </div>
 
-        <h2>My Projects</h2>
-        <p>Check out my projects on GitHub!</p>
-        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
-            Visit GitHub
-        </a>
+      <div class="about-grid">
+        <figure class="polaroid" data-reveal>
+          <span class="tape-piece" aria-hidden="true"></span>
+          <picture>
+            <source srcset="assets/img/may-holiday.webp" type="image/webp">
+            <img src="assets/img/may-holiday.jpg" width="900" height="1350" loading="lazy"
+                 alt="May He smiling in front of a glowing pink-and-white holiday tree">
+          </picture>
+          <figcaption>off the clock, holiday mode ✨</figcaption>
+        </figure>
+
+        <div class="about-copy" data-reveal>
+          <p class="lead">Models get the headlines. I’m drawn to everything around them — the pipelines, guardrails, retries and tests that turn a clever demo into something people can actually rely on.</p>
+          <p>I’m a master’s student in Electrical &amp; Computer Engineering (Software Engineering &amp; Systems) at <strong>UT Austin</strong>, after earning my B.S. in Computer Science with a minor in Mathematics from <strong>Texas A&amp;M</strong> with a 4.0. This summer at <strong>JD.com</strong> in Beijing, I built the backend brain of an AI livestream host: it reads a flood of shopper comments, decides what’s worth answering, grounds every reply in real product data, and checks the price before it speaks.</p>
+          <p>Before that I led the backend (and the team, as COO) on an AI capstone for <strong>Wärtsilä</strong>, shipped real-time transit APIs for Austin’s CapMetro riders, and built annotation tooling for autonomous-driving research. I work natively in Mandarin and comfortably in English, and I’m happiest on teams that care about clean interfaces and honest tests.</p>
+
+          <dl class="facts">
+            <div><dt>Studying</dt><dd>M.S. ECE, Software Eng. &amp; Systems · UT Austin · 2028</dd></div>
+            <div><dt>Graduated</dt><dd>B.S. Computer Science, Math minor · Texas A&amp;M · GPA 4.0</dd></div>
+            <div><dt>Speaks</dt><dd>English · 中文 (native Mandarin)</dd></div>
+            <div><dt>Seeking</dt><dd>2027 internships in SWE · AI · Backend</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="section wrap section-tight" id="numbers" aria-labelledby="numbers-title">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><span>02</span> In numbers</p>
+        <h2 id="numbers-title">A few numbers I’m <em>proud of</em>.</h2>
+      </div>
+      <div class="bento">
+        <article class="stat c-cobalt" data-reveal>
+          <p class="num"><span data-count="4.0" data-decimals="1">4.0</span></p>
+          <div><h3>GPA</h3><p>B.S. Computer Science, Texas A&amp;M</p></div>
+        </article>
+        <article class="stat c-blush" data-reveal>
+          <p class="num"><span data-count="443">443</span></p>
+          <div><h3>passing tests</h3><p>guarding the core of the JD.com agent pipeline</p></div>
+        </article>
+        <article class="stat c-mustard wide" data-reveal>
+          <p class="num"><span data-count="27000">27,000</span></p>
+          <div><h3>applications classified</h3><p>by the AI module I built and deployed for Wärtsilä</p></div>
+        </article>
+        <article class="stat c-sage" data-reveal>
+          <p class="num"><span data-count="92">92</span>%</p>
+          <div><h3>hard-pass rate</h3><p>across a 24-case livestream evaluation suite</p></div>
+        </article>
+        <article class="stat c-lilac" data-reveal>
+          <p class="num"><span data-count="25">25</span></p>
+          <div><h3>REST APIs</h3><p>powering live CapMetro bus tracking</p></div>
+        </article>
+        <article class="stat c-paper" data-reveal>
+          <p class="num"><span data-count="15">15</span>s</p>
+          <div><h3>real-time refresh</h3><p>streamed from the Texas Open Data Portal</p></div>
+        </article>
+        <article class="stat c-ink" data-reveal>
+          <p class="num">≤1</p>
+          <div><h3>LLM call per decision</h3><p>deterministic logic first, generation last</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section wrap" id="work">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><span>03</span> Selected work</p>
+        <h2>Things I’ve built, <em>tile by tile</em>.</h2>
+        <p class="section-sub">Four very different problems, one habit: make it correct, make it observable, then make it delightful.</p>
+      </div>
+
+      <div class="jobs">
+        <!-- JD -->
+        <article class="job" style="--i:0" data-reveal>
+          <div class="job-body">
+            <header class="job-head">
+              <span class="job-no">01</span>
+              <div>
+                <p class="job-org"><b>JD.com, Inc.</b><span>AI/Backend Software Engineering Intern</span></p>
+                <p class="job-meta">May – Aug 2026 · Beijing, China</p>
+              </div>
+            </header>
+            <h3 class="job-title">Livestream Commerce AI Agent</h3>
+            <p class="job-lead">A FastAPI service that turns a chaotic livestream chat into grounded, on-brand replies from an AI avatar host.</p>
+            <ul class="job-points">
+              <li>Built a <strong>10-stage decision pipeline</strong> that separates deterministic decisioning from LLM generation, so it makes <strong>at most one model call</strong> per decision.</li>
+              <li>Filtered stale and low-value events, and aggregated requests by SKU and intent before anything reached the model.</li>
+              <li>Grounded replies in shopping-cart and product data, with price/promo validation, sensitive-language checks, HTTP 429 retries, structured traces and template or no-reply fallbacks.</li>
+            </ul>
+            <div class="job-metrics">
+              <span><b>92%</b> hard-pass · 24-case eval</span>
+              <span><b>443</b> passing tests</span>
+            </div>
+            <ul class="chips"><li>Python</li><li>FastAPI</li><li>LLM APIs</li><li>Embeddings</li><li>Pytest</li><li>Docker</li></ul>
+            <a class="job-link" href="#playground">Try the interactive sketch <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="job-visual c-blush" aria-hidden="true">
+            <div class="viz-pipe">
+              <div class="vp-asks"><span>how much?</span><span>price pls</span><span>cardigan $?</span></div>
+              <div class="vp-arrow">↓</div>
+              <div class="vp-grid">
+                <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i>
+                <i style="--i:9"></i><i style="--i:8"></i><i style="--i:7"></i><i style="--i:6"></i><i style="--i:5"></i>
+              </div>
+              <div class="vp-arrow">↓</div>
+              <div class="vp-reply">“It’s $39 — and your 2nd one is 50% off!” <b>✓</b></div>
+              <p class="viz-cap">3 questions → 10 stages → 1 grounded answer</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Wartsila -->
+        <article class="job" style="--i:1" data-reveal>
+          <div class="job-body">
+            <header class="job-head">
+              <span class="job-no">02</span>
+              <div>
+                <p class="job-org"><b>Wärtsilä (Finland)</b><span>COO &amp; Backend Lead, Senior Capstone</span></p>
+                <p class="job-meta">Aug – Dec 2025 · College Station, TX</p>
+              </div>
+            </header>
+            <h3 class="job-title">AI-Powered Internal Application Manager</h3>
+            <p class="job-lead">Helping an industrial sponsor find outdated, unlicensed and vulnerable software across its devices, then suggest safer alternatives.</p>
+            <ul class="job-points">
+              <li>Designed the <strong>FastAPI + PostgreSQL</strong> backend that unifies device, software, license and CVE data to automatically detect outdated or unlicensed applications.</li>
+              <li>Built and deployed the AI classification module that categorizes <strong>27,000 applications</strong> by function and recommends secure, approved alternatives.</li>
+              <li>Ran the team as COO: Trello and Git workflows, DevOps and CI/CD, and weekly reports to the sponsor.</li>
+            </ul>
+            <ul class="chips"><li>FastAPI</li><li>PostgreSQL</li><li>AI classification</li><li>CI/CD</li><li>Team leadership</li></ul>
+          </div>
+          <div class="job-visual c-mustard" aria-hidden="true">
+            <div class="viz-sort">
+              <div class="sort-grid" id="sort-grid"></div>
+              <ul class="sort-legend">
+                <li><i class="k-ok"></i>approved</li><li><i class="k-old"></i>outdated</li>
+                <li><i class="k-lic"></i>unlicensed</li><li><i class="k-cve"></i>CVE risk</li>
+              </ul>
+              <p class="viz-cap">27,000 apps → sorted, flagged, replaced</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Teamup / CapMetro -->
+        <article class="job" style="--i:2" data-reveal>
+          <div class="job-body">
+            <header class="job-head">
+              <span class="job-no">03</span>
+              <div>
+                <p class="job-org"><b>Teamup · Apps for Good</b><span>Backend Developer Intern</span></p>
+                <p class="job-meta">Jun – Aug 2025 · Austin, TX (Remote)</p>
+              </div>
+            </header>
+            <h3 class="job-title">CapMetro Real-Time Bus App</h3>
+            <p class="job-lead">Live bus tracking and schedule updates for Austin riders, refreshed every fifteen seconds.</p>
+            <ul class="job-points">
+              <li>Built the backend in Python/Flask and implemented <strong>25 RESTful APIs</strong> for live tracking and schedule updates.</li>
+              <li>Integrated the Texas Open Data Portal for <strong>15-second real-time updates</strong> and supported the Google Maps frontend integration.</li>
+              <li>Wrote automated Python test scripts for data accuracy and performance, shipping in Agile Scrum sprints with code reviews.</li>
+            </ul>
+            <ul class="chips"><li>Python</li><li>Flask</li><li>REST APIs</li><li>Open Data</li><li>Google Maps API</li><li>Scrum</li></ul>
+          </div>
+          <div class="job-visual c-sage" aria-hidden="true">
+            <div class="viz-bus">
+              <div class="bus-live"><span class="pulse"></span>LIVE <span class="bus-count">next update in <b id="bus-count">15</b>s</span></div>
+              <svg viewBox="0 0 300 210" class="bus-map">
+                <path class="road-bg" d="M20 180 C 60 180, 70 120, 120 118 S 170 60, 210 58 S 270 40, 282 22"/>
+                <path id="bus-route" class="road" d="M20 180 C 60 180, 70 120, 120 118 S 170 60, 210 58 S 270 40, 282 22"/>
+                <g class="stop"><circle cx="20" cy="180" r="7"/><text x="34" y="196">Congress Ave</text></g>
+                <g class="stop"><circle cx="120" cy="118" r="7"/><text x="132" y="140">UT Campus</text></g>
+                <g class="stop"><circle cx="210" cy="58" r="7"/><text x="150" y="44">The Domain</text></g>
+                <g class="bus">
+                  <rect x="-15" y="-9" width="30" height="18" rx="5"/>
+                  <rect class="win" x="-10" y="-5" width="7" height="6" rx="1.5"/>
+                  <rect class="win" x="0" y="-5" width="7" height="6" rx="1.5"/>
+                  <animateMotion dur="9s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+                    <mpath href="#bus-route"/>
+                  </animateMotion>
+                </g>
+              </svg>
+              <p class="viz-cap">25 endpoints · 15 s refresh · on time</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- USL -->
+        <article class="job" style="--i:3" data-reveal>
+          <div class="job-body">
+            <header class="job-head">
+              <span class="job-no">04</span>
+              <div>
+                <p class="job-org"><b>Unmanned System Lab, Texas A&amp;M</b><span>Student Technician</span></p>
+                <p class="job-meta">Jul – Aug 2024 · College Station, TX</p>
+              </div>
+            </header>
+            <h3 class="job-title">Autonomous-Driving Annotation Tool</h3>
+            <p class="job-lead">Tooling that helps researchers label stereo-vision data faster and more accurately.</p>
+            <ul class="job-points">
+              <li>Designed a <strong>Python GUI tool</strong> for graph labeling that improved data accuracy for autonomous-driving research.</li>
+              <li>Collected and annotated stereo-vision data used to train AI perception models.</li>
+              <li>Worked with research teams to streamline data-processing workflows for large-scale annotation.</li>
+            </ul>
+            <ul class="chips"><li>Python</li><li>GUI development</li><li>Stereo vision</li><li>Data pipelines</li></ul>
+          </div>
+          <div class="job-visual c-lilac" aria-hidden="true">
+            <div class="viz-stereo">
+              <div class="frames">
+                <svg viewBox="0 0 140 110" class="frame">
+                  <text x="8" y="16" class="f-lbl">L</text>
+                  <path class="lane" d="M10 108 L62 46 M130 108 L78 46 M70 108 L70 98 M70 88 L70 80 M70 70 L70 64"/>
+                  <g class="car" transform="translate(58 66)">
+                    <rect x="0" y="8" width="34" height="14" rx="4"/><rect x="6" y="0" width="22" height="12" rx="4"/>
+                    <circle cx="8" cy="23" r="3.5"/><circle cx="26" cy="23" r="3.5"/>
+                  </g>
+                  <rect class="bbox" x="54" y="62" width="42" height="32" rx="2"/>
+                  <text x="54" y="58" class="f-tag">car 0.97</text>
+                </svg>
+                <svg viewBox="0 0 140 110" class="frame">
+                  <text x="8" y="16" class="f-lbl">R</text>
+                  <path class="lane" d="M10 108 L62 46 M130 108 L78 46 M70 108 L70 98 M70 88 L70 80 M70 70 L70 64"/>
+                  <g class="car" transform="translate(46 66)">
+                    <rect x="0" y="8" width="34" height="14" rx="4"/><rect x="6" y="0" width="22" height="12" rx="4"/>
+                    <circle cx="8" cy="23" r="3.5"/><circle cx="26" cy="23" r="3.5"/>
+                  </g>
+                  <rect class="bbox" x="42" y="62" width="42" height="32" rx="2"/>
+                  <text x="42" y="58" class="f-tag">car 0.96</text>
+                </svg>
+              </div>
+              <p class="viz-cap">left ↔ right · disparity 12 px · labeled</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PLAYGROUND ============ -->
+    <section class="section wrap" id="playground">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><span>04</span> Playground</p>
+        <h2>Meet the agent that <em>thinks before it speaks</em>.</h2>
+        <p class="section-sub">A hands-on sketch of the livestream-commerce agent I built at JD.com. Shopper comments pour in. Deterministic stages filter out the noise, merge duplicate questions by product and intent, and ground the answer in catalog data, so the expensive LLM gets called at most once per decision (sometimes not at all). Ask the host something and watch your question travel.</p>
+      </div>
+
+      <div class="lab" id="lab" data-reveal>
+        <div class="lab-top">
+          <p class="lab-title"><span class="rec" aria-hidden="true"></span>LIVE <span class="lab-show">· Mosaic Home Goods (simulated stream)</span></p>
+          <dl class="lab-stats">
+            <div><dt>events in</dt><dd id="st-in">0</dd></div>
+            <div><dt>filtered</dt><dd id="st-drop">0</dd></div>
+            <div><dt>LLM calls</dt><dd id="st-llm">0</dd></div>
+            <div><dt>calls / event</dt><dd id="st-ratio">—</dd></div>
+          </dl>
+          <button class="lab-btn" id="lab-toggle" type="button" aria-pressed="false">Pause</button>
+        </div>
+
+        <ol class="stages" id="stages">
+          <li data-stage="ingest" style="--sc:var(--lilac)"><span>01</span><b>Ingest</b><small>batch new events</small></li>
+          <li data-stage="filter" style="--sc:var(--berry-l)"><span>02</span><b>Filter</b><small>drop stale &amp; low-value</small></li>
+          <li data-stage="aggregate" style="--sc:var(--mustard)"><span>03</span><b>Aggregate</b><small>group by SKU + intent</small></li>
+          <li data-stage="ground" style="--sc:var(--sage)"><span>04</span><b>Ground</b><small>cart &amp; product facts</small></li>
+          <li data-stage="generate" style="--sc:var(--cobalt-l)"><span>05</span><b>Generate</b><small>≤ 1 LLM call</small></li>
+          <li data-stage="validate" style="--sc:var(--blush)"><span>06</span><b>Validate</b><small>price · promo · language</small></li>
+          <li data-stage="respond" style="--sc:var(--paper-lab)"><span>07</span><b>Respond</b><small>reply, template or silence</small></li>
+        </ol>
+
+        <div class="lab-body">
+          <div class="panel panel-chat">
+            <h3 class="panel-h">Viewer chat</h3>
+            <ul class="chat" id="chat"></ul>
+            <form class="ask" id="ask" autocomplete="off">
+              <label class="sr-only" for="ask-input">Ask the AI host a question</label>
+              <input id="ask-input" maxlength="80" placeholder="Ask the host… e.g. how much is the mug?">
+              <button type="submit">Send</button>
+            </form>
+            <div class="suggest" id="suggest">
+              <button type="button">is there a coupon on the earbuds?</button>
+              <button type="button">what sizes for the cardigan?</button>
+              <button type="button">666666</button>
+              <button type="button">how much?</button>
+            </div>
+          </div>
+          <div class="panel panel-host">
+            <h3 class="panel-h">AI host</h3>
+            <div class="host" id="host"></div>
+            <p class="pinned" id="pinned">Pinned: <b>Cloud Knit Cardigan</b></p>
+          </div>
+          <div class="panel panel-trace">
+            <h3 class="panel-h">Structured trace</h3>
+            <ol class="trace" id="trace"></ol>
+          </div>
+        </div>
+        <p class="lab-note">A toy re-creation for illustration: deterministic rules and templates running in your browser, with no real model calls and no JD data. The production pipeline has 10 stages; this sketch shows 7.</p>
+        <p class="lab-nojs">Turn on JavaScript to play with the live simulation.</p>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section wrap section-tight" id="education">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><span>05</span> Education</p>
+        <h2>From College Station <em>to Austin</em>.</h2>
+      </div>
+      <div class="edu">
+        <article class="school c-tam" data-reveal>
+          <p class="school-when">2022 — 2026</p>
+          <h3>Texas A&amp;M University</h3>
+          <p class="school-deg">B.S. Computer Science<br><span>Minor in Mathematics</span></p>
+          <p class="school-gpa"><b>4.0</b> / 4.0 GPA</p>
+          <p class="school-course">Machine Learning · Cloud Computing · Parallel Computing</p>
+        </article>
+        <div class="edu-arrow" aria-hidden="true">
+          <svg viewBox="0 0 120 40"><path d="M4 28 C 30 4, 80 4, 112 22"/><path d="M100 14 L113 23 L99 29"/></svg>
+        </div>
+        <article class="school c-ut" data-reveal>
+          <p class="school-when">2026 — 2028 (expected)</p>
+          <h3>The University of Texas at Austin</h3>
+          <p class="school-deg">M.S. Electrical &amp; Computer Engineering<br><span>Software Engineering &amp; Systems</span></p>
+          <p class="school-gpa"><b>Now</b> in progress</p>
+          <p class="school-course">Software Testing · Software Engineering</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ TOOLBOX ============ -->
+    <section class="section wrap" id="toolbox">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><span>06</span> Toolbox</p>
+        <h2>The tools I <em>reach for</em>.</h2>
+      </div>
+      <div class="tools">
+        <article class="tool" style="--tc:var(--cobalt)" data-reveal>
+          <h3><i></i>Languages</h3>
+          <ul class="chips"><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>C</li><li>C++</li><li>Java</li><li>SQL</li><li>MATLAB</li><li>HTML/CSS</li></ul>
+        </article>
+        <article class="tool" style="--tc:var(--sage)" data-reveal>
+          <h3><i></i>Backend &amp; Data</h3>
+          <ul class="chips"><li>FastAPI</li><li>Flask</li><li>Node.js</li><li>Express</li><li>Hono</li><li>PostgreSQL</li><li>SQLite</li><li>MySQL</li><li>RESTful APIs</li></ul>
+        </article>
+        <article class="tool" style="--tc:var(--blush-d)" data-reveal>
+          <h3><i></i>AI &amp; Agents</h3>
+          <ul class="chips"><li>LLM APIs</li><li>Embeddings</li><li>LangChain</li><li>LangGraph</li><li>Codex</li><li>AI classification</li><li>Eval suites</li></ul>
+        </article>
+        <article class="tool" style="--tc:var(--mustard)" data-reveal>
+          <h3><i></i>Frontend</h3>
+          <ul class="chips"><li>React</li><li>TanStack Query</li><li>TanStack Router</li><li>Chart.js</li><li>GUI design</li></ul>
+        </article>
+        <article class="tool" style="--tc:var(--lilac)" data-reveal>
+          <h3><i></i>Infra &amp; Practice</h3>
+          <ul class="chips"><li>Docker</li><li>AWS</li><li>Linux</li><li>Git</li><li>CI/CD</li><li>Pytest</li><li>Agile / Scrum</li></ul>
+        </article>
+        <article class="tool" style="--tc:var(--berry)" data-reveal>
+          <h3><i></i>Coursework</h3>
+          <ul class="chips"><li>Machine Learning</li><li>Cloud Computing</li><li>Parallel Computing</li><li>Software Testing</li><li>Software Engineering</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="mosaic-strip" id="mosaic-strip" aria-hidden="true"></div>
+      <div class="contact-art" id="contact-art" aria-hidden="true"></div>
+      <div class="wrap contact-inner">
+        <p class="kicker" data-reveal><span>07</span> Contact</p>
+        <h2 class="contact-h" data-reveal>Let’s build something <em>worth talking about.</em></h2>
+        <p class="contact-sub" data-reveal>I’m looking for 2027 software engineering internships on AI, backend and platform teams. If you’re hiring, or just want to talk agents, APIs and testing, my inbox is open.</p>
+        <div class="contact-mail" data-reveal>
+          <a class="mail" href="mailto:he.wanting0501@gmail.com">he.wanting0501@gmail.com</a>
+          <button class="btn btn-ghost btn-sm copy" type="button" data-copy="he.wanting0501@gmail.com">Copy email</button>
+        </div>
+        <ul class="contact-links" data-reveal>
+          <li><a class="btn btn-ink" href="https://www.linkedin.com/in/wanting-he-220188331" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a class="btn btn-ghost" href="https://github.com/maaay551" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a class="btn btn-ghost" href="assets/May_He_Resume.pdf" target="_blank" rel="noopener">Résumé PDF <span aria-hidden="true">↓</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> May (Wanting) He · built tile by tile</p>
+      <p class="footer-time" id="local-time" aria-live="off">Texas · <span>—</span></p>
+      <a href="#top" class="to-top">Back to top ↑</a>
     </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
