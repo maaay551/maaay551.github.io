@@ -470,42 +470,61 @@ h2 em { font-style: italic; color: var(--cobalt); }
   font-family: var(--serif); font-style: italic; font-size: 1.14rem; line-height: 1.2;
 }
 
-/* k-pop tile: a dark "stage" with drifting lights, so it sits naturally next to the photos */
+/* k-pop tile: a quiet nod to NCT's neon-green "terminal / data" look */
 .kp-media {
+  --neo: #B6F400;
   display: flex; flex-direction: column;
   padding: 16px 18px;
-  background: #1F1613; color: #F7F0E6;
+  color: #F2F5EA;
+  background:
+    radial-gradient(70% 60% at 0% 100%, rgba(182, 244, 0, .07), transparent 70%),
+    linear-gradient(rgba(182, 244, 0, .06) 1px, transparent 1px) 0 0 / 100% 24px,
+    linear-gradient(90deg, rgba(182, 244, 0, .06) 1px, transparent 1px) 0 0 / 24px 100%,
+    #0A0C08;
   isolation: isolate;
 }
+/* CRT scanlines */
 .kp-media::before {
-  content: ""; position: absolute; inset: -35%; z-index: -1;
-  background:
-    radial-gradient(closest-side, rgba(228, 138, 166, .55), transparent) 18% 20% / 60% 60% no-repeat,
-    radial-gradient(closest-side, rgba(187, 166, 222, .45), transparent) 86% 32% / 55% 55% no-repeat,
-    radial-gradient(closest-side, rgba(237, 190, 79, .32), transparent) 52% 96% / 70% 50% no-repeat;
-  filter: blur(6px);
-  animation: stage 14s ease-in-out infinite alternate;
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, .3) 0 1px, transparent 1px 3px);
 }
-@keyframes stage { to { transform: translate(6%, -4%) rotate(8deg); } }
+/* soft neon glow in the corner */
+.kp-media::after {
+  content: ""; position: absolute; top: -25%; right: -25%; width: 80%; height: 80%; z-index: -1; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(182, 244, 0, .3), transparent);
+  animation: neoPulse 5s ease-in-out infinite alternate;
+}
+@keyframes neoPulse { from { opacity: .5; transform: scale(.94); } to { opacity: 1; transform: scale(1.06); } }
 .kp-head { display: flex; align-items: center; justify-content: space-between; }
-.kp-label { font: 500 .7rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; opacity: .85; }
+.kp-label { font: 500 .74rem/1 var(--mono); letter-spacing: .06em; color: var(--neo); }
+.kp-cursor { display: inline-block; width: .55em; height: 1em; margin-left: 3px; vertical-align: -2px; background: var(--neo); animation: cursor 1.05s steps(1) infinite; }
+@keyframes cursor { 50% { opacity: 0; } }
+.kp-bits {
+  margin-top: 12px; overflow: hidden; white-space: nowrap;
+  font: 500 .56rem/1 var(--mono); letter-spacing: .2em; color: var(--neo); opacity: .4;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent);
+}
+.kp-bits-track { display: inline-flex; animation: marquee 22s linear infinite; }
+.kp-bits-track span { padding-right: 1.4em; }
 .kp-list { margin-top: auto; }
 .kp-list li {
   display: grid; grid-template-columns: 3ch minmax(0, 1fr) auto; align-items: baseline; column-gap: 8px; row-gap: 4px;
-  padding: 8px 0; border-top: 1px solid rgba(247, 240, 230, .18);
+  padding: 8px 0; border-top: 1px solid rgba(182, 244, 0, .2);
 }
-.kp-n { font: .7rem/1 var(--mono); opacity: .6; }
+.kp-n { font: .7rem/1 var(--mono); color: var(--neo); opacity: .7; }
 .kp-song { overflow: hidden; font-family: var(--serif); font-style: italic; font-size: clamp(1.3rem, 1.8vw, 1.6rem); line-height: 1.05; white-space: nowrap; text-overflow: ellipsis; }
-.kp-artist { font: 500 .68rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; opacity: .8; }
+.kp-artist { font: 500 .68rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; color: var(--neo); }
 .kp-listen {
   align-self: flex-start; display: inline-block;
   margin-top: 12px; padding: 8px 13px;
-  border: 1.5px solid #F7F0E6; border-radius: 999px;
-  background: #F7F0E6; color: #1F1613;
+  border: 1.5px solid var(--neo); border-radius: 999px;
+  background: var(--neo); color: #0A0C08;
+  box-shadow: 0 0 14px rgba(182, 244, 0, .3);
   font: 600 .76rem/1 var(--sans); text-decoration: none; white-space: nowrap;
   transition: transform .25s var(--ease), box-shadow .25s var(--ease);
 }
-.kp-listen:hover { transform: translate(-2px, -2px); box-shadow: 2px 2px 0 #E48AA6; }
+.kp-listen:hover { transform: translate(-2px, -2px); box-shadow: 2px 2px 0 #F2F5EA, 0 0 18px rgba(182, 244, 0, .45); }
 /* the card adapts to its own width, not the viewport */
 .life-kpop { container-type: inline-size; }
 @container (max-width: 250px) {
@@ -519,10 +538,10 @@ h2 em { font-style: italic; color: var(--cobalt); }
   .kp-pre { display: none; }
 }
 .kp-eq { display: flex; align-items: flex-end; gap: 3px; height: 22px; }
-.kp-eq i { width: 4px; height: 100%; border-radius: 2px; background: #F7F0E6; transform-origin: bottom; animation: eq .8s ease-in-out infinite alternate; }
-.kp-eq i:nth-child(2) { animation-duration: .55s; animation-delay: -.2s; background: var(--t-blush); }
-.kp-eq i:nth-child(3) { animation-duration: .7s; animation-delay: -.4s; background: var(--t-mustard); }
-.kp-eq i:nth-child(4) { animation-duration: .5s; animation-delay: -.1s; background: var(--t-sage); }
+.kp-eq i { width: 4px; height: 100%; border-radius: 2px; background: var(--neo); transform-origin: bottom; animation: eq .8s ease-in-out infinite alternate; }
+.kp-eq i:nth-child(2) { animation-duration: .55s; animation-delay: -.2s; opacity: .7; }
+.kp-eq i:nth-child(3) { animation-duration: .7s; animation-delay: -.4s; }
+.kp-eq i:nth-child(4) { animation-duration: .5s; animation-delay: -.1s; opacity: .7; }
 .kp-eq i:nth-child(5) { animation-duration: .9s; animation-delay: -.3s; }
 @keyframes eq { from { transform: scaleY(.22); } to { transform: scaleY(1); } }
 
@@ -950,7 +969,7 @@ h2 em { font-style: italic; color: var(--cobalt); }
 }
 @media (max-width: 860px) {
   .nav-links { display: none; }
-  .life { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; grid-auto-rows: 272px; }
+  .life { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; grid-auto-rows: 292px; }
   .lab-stats { margin-left: 0; width: 100%; justify-content: space-between; order: 3; }
   .lab-btn { margin-left: auto; }
 }
@@ -977,7 +996,7 @@ h2 em { font-style: italic; color: var(--cobalt); }
   .t3 { --s: 40px; left: 86%; }
   .cta .btn { flex: 1 1 auto; }
   .stages small { display: none; }
-  .life { grid-auto-rows: 284px; gap: 12px; }
+  .life { grid-auto-rows: 302px; gap: 12px; }
   .life-cap { padding: 8px 11px 9px; font-size: .98rem; }
   .stages li { padding: 10px; }
   .stages b { font-size: .82rem; }
