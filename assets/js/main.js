@@ -46,8 +46,10 @@
   const navTargets = navLinks.map((a) => $(a.getAttribute('href'))).filter(Boolean);
   const navObs = new IntersectionObserver((es) => {
     es.forEach((e) => {
-      if (!e.isIntersecting) return;
-      navLinks.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+      const link = navLinks.find((a) => a.getAttribute('href') === '#' + e.target.id);
+      if (!link) return;
+      if (e.isIntersecting) navLinks.forEach((a) => a.classList.toggle('active', a === link));
+      else link.classList.remove('active'); // e.g. scrolled into a section that has no nav link
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   navTargets.forEach((t) => navObs.observe(t));
